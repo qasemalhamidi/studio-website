@@ -38,7 +38,7 @@ export const translations = {
     estoreT: 'E-Store',
     cta: 'See our projects',
     aboutText: 'We are a small software studio. We build in short stages and test each one before moving on.',
-  Studio: 'Studio',
+    Studio: 'Studio',
     contactText: 'Tell us what you want to build.',
     skip: 'Skip to content', home: 'Home', store: 'Store', privacy: 'Privacy Policy',
     terms: 'Terms and Conditions', services: 'Services', projects: 'Projects',
