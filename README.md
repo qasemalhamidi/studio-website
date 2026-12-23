@@ -25,11 +25,8 @@ HTML5, CSS3, vanilla JavaScript (ES modules), Fake Store API, localStorage.
 
 ## Installation and running
 
-No dependencies to install. Unzip or copy the folder, then from inside it:
-
-    python -m http.server 5500
-
-Open http://localhost:5500 (ES modules do not work from file://).
+run Live Server
+http://127.0.0.1:5500/
 
 ## API
 
