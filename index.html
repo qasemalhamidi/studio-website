@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="titleHome">Studio | Software company</title>
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/landing.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Studio</a>
+      <nav class="main-nav" aria-label="Main" data-i18n-label="mainNav">
+        <a href="index.html" aria-current="page" data-i18n="home">Home</a>
+        <a href="store.html" data-i18n="store">Store</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn" id="lang-toggle" lang="ar">العربية</button>
+        <button type="button" class="btn" id="theme-toggle" aria-pressed="false" data-i18n="darkMode">Dark mode</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" data-i18n="heroTitle">Software built to keep working</h1>
+      <p data-i18n="heroText">We design and develop web applications for growing businesses.</p>
+      <a class="btn btn--primary" href="#projects" data-i18n="cta">See our projects</a>
+    </section>
+    <section id="services" class="reveal" aria-labelledby="services-title">
+      <h2 id="services-title" data-i18n="services">Services</h2>
+      <div class="cards">
+        <article class="card"><h3 data-i18n="webT">Web applications</h3><p data-i18n="webD">Dashboards, portals and online stores.</p></article>
+        <article class="card"><h3 data-i18n="uiT">Interface design</h3><p data-i18n="uiD">Clear, accessible screens in Arabic and English.</p></article>
+        <article class="card"><h3 data-i18n="careT">Maintenance</h3><p data-i18n="careD">Fixes, updates and performance work.</p></article>
+      </div>
+    </section>
+    <section id="projects" class="reveal" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="projects">Projects</h2>
+      <div class="cards">
+        <article class="card card--link">
+          <h3><a href="store.html" data-i18n="estoreT">E-Store</a></h3>
+          <p data-i18n="estoreD">A working shop with search, filters and a cart.</p><span class="badge" data-i18n="available">Available</span>
+        </article>
+        <article class="card card--disabled" tabindex="0" aria-disabled="true" aria-describedby="tip2">
+          <h3 data-i18n="p2T">Project 2</h3><span class="badge" data-i18n="soon">Coming Soon</span>
+          <span class="tooltip" role="tooltip" id="tip2" data-i18n="unavailable">Unavailable</span>
+        </article>
+        <article class="card card--disabled" tabindex="0" aria-disabled="true" aria-describedby="tip3">
+          <h3 data-i18n="p3T">Project 3</h3><span class="badge" data-i18n="soon">Coming Soon</span>
+          <span class="tooltip" role="tooltip" id="tip3" data-i18n="unavailable">Unavailable</span>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="reveal" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="about">About</h2>
+      <p data-i18n="aboutText">We are a small software studio. We build in short stages and test each one before moving on.</p>
+    </section>
+    <section id="contact" class="reveal" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contact">Contact</h2>
+      <p data-i18n="contactText">Tell us what you want to build.</p>
+      <p><a class="btn" href="mailto:hello@example.com" dir="ltr">hello@example.com</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav class="container footer-nav" aria-label="Footer" data-i18n-label="footerNav">
+      <a href="index.html" data-i18n="home">Home</a>
+      <a href="store.html" data-i18n="store">Store</a>
+      <a href="legal.html#privacy" data-i18n="privacy">Privacy Policy</a>
+      <a href="legal.html#terms" data-i18n="terms">Terms and Conditions</a>
+    </nav>
+  </footer>
+</body>
+</html>

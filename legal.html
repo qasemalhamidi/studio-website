@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="titleLegal">Legal | Studio</title>
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/legal.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Studio</a>
+      <nav class="main-nav" aria-label="Main" data-i18n-label="mainNav">
+        <a href="index.html" data-i18n="home">Home</a>
+        <a href="store.html" data-i18n="store">Store</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn" id="lang-toggle" lang="ar">العربية</button>
+        <button type="button" class="btn" id="theme-toggle" aria-pressed="false" data-i18n="darkMode">Dark mode</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <h1 data-i18n="legal">Legal</h1>
+    <div class="tabs" role="tablist" aria-label="Legal" data-i18n-label="legal">
+      <button type="button" class="btn" role="tab" id="tab-privacy" aria-controls="privacy" data-i18n="privacy">Privacy Policy</button>
+      <button type="button" class="btn" role="tab" id="tab-terms" aria-controls="terms" data-i18n="terms">Terms and Conditions</button>
+    </div>
+    <section id="privacy" class="panel" role="tabpanel" aria-labelledby="tab-privacy" tabindex="0">
+      <h2 data-i18n="privacyH0">Introduction</h2>
+      <p data-i18n="privacyP0">This policy explains how Studio handles information when you use this website.</p>
+      <h2 data-i18n="privacyH1">Information We Collect</h2>
+      <p data-i18n="privacyP1">Your theme, language, store view and cart are saved in your browser. If you email us, we receive what you send.</p>
+      <h2 data-i18n="privacyH2">How We Use Information</h2>
+      <p data-i18n="privacyP2">Saved settings restore your choices. Emails are used only to reply to you.</p>
+      <h2 data-i18n="privacyH3">Data Protection</h2>
+      <p data-i18n="privacyP3">We do not store sensitive data in your browser. You can clear saved data at any time.</p>
+      <h2 data-i18n="privacyH4">Contact Information</h2>
+      <p data-i18n="privacyP4">Send privacy questions to hello@example.com.</p>
+    </section>
+    <section id="terms" class="panel" role="tabpanel" aria-labelledby="tab-terms" tabindex="0">
+      <h2 data-i18n="termsH0">Introduction</h2>
+      <p data-i18n="termsP0">By using this website you agree to these terms.</p>
+      <h2 data-i18n="termsH1">User Responsibilities</h2>
+      <p data-i18n="termsP1">Use the website lawfully and do not try to disrupt it.</p>
+      <h2 data-i18n="termsH2">Intellectual Property</h2>
+      <p data-i18n="termsP2">The design, text and code belong to Studio unless stated otherwise.</p>
+      <h2 data-i18n="termsH3">Limitation of Liability</h2>
+      <p data-i18n="termsP3">The store is a demonstration and takes no real orders. The website is provided as is.</p>
+      <h2 data-i18n="termsH4">Changes to Terms</h2>
+      <p data-i18n="termsP4">We may update these terms. The latest version is always on this page.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav class="container footer-nav" aria-label="Footer" data-i18n-label="footerNav">
+      <a href="index.html" data-i18n="home">Home</a>
+      <a href="store.html" data-i18n="store">Store</a>
+      <a href="legal.html#privacy" data-i18n="privacy">Privacy Policy</a>
+      <a href="legal.html#terms" data-i18n="terms">Terms and Conditions</a>
+    </nav>
+  </footer>
+</body>
+</html>
